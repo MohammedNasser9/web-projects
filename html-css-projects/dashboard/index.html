@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Dashboard</title>
+
+      <!-- ========== Normalize CSS File => Reset & Render Elements Uniformly ========== -->
+      <link rel="stylesheet" href="CSS/normalize.css" />
+
+      <!-- ========== Font Awesome Library => Icon Fonts ========== -->
+      <link rel="stylesheet" href="CSS/all.min.css" />
+
+      <!-- ========== Framework CSS File => Utilities & Layout System ========== -->
+      <link rel="stylesheet" href="CSS/framework.css" />
+
+      <!-- ========== Main CSS File => Your Custom Styles ========== -->
+      <link rel="stylesheet" href="CSS/style.css" />
+
+      <!-- ========== Google Fonts => Open Sans ========== -->
+      <link rel="preconnect" href="https://fonts.googleapis.com" />
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+      <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet" />
+
+  </head>
+  <body>
+      <div class="page d-flex">
+        <div class="arrow-right"><i class="fa-solid fa-arrow-right"></i></div>
+        <!-- SideBar Starts -->
+        <div class="sidebar bg-white p-20 p-relative">
+          <h3 class="txt-c p-relative " >Elnesr</h3>
+          <ul>
+            <li>
+              <a class="active d-flex align-center fs-14 c-black rad-6 p-10" href="#">
+                <i class="fa-regular fa-chart-bar fa-fw"></i>
+                <span>Dashboard</span>
+              </a>
+            </li>
+            <li>
+              <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="#">
+                <i class="fa-solid fa-gear fa-fw"></i>
+                <span>Settings</span>
+              </a>
+            </li>
+            <li>
+              <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="#">
+                <i class="fa-regular fa-user fa-fw"></i>
+                <span>Profile</span>
+              </a>
+            </li>
+            <li>
+              <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="#">
+                <i class="fa-solid fa-diagram-project fa-fw"></i>
+                <span>Projects</span>
+              </a>
+            </li>
+            <li>
+              <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="#">
+                <i class="fa-solid fa-graduation-cap fa-fw"></i>
+                <span>Courses</span>
+              </a>
+            </li>
+            <li>
+              <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="#">
+                <i class="fa-regular fa-circle-user fa-fw"></i>
+                <span>Friends</span>
+              </a>
+            </li>
+            <li>
+              <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="#">
+                <i class="fa-regular fa-file fa-fw"></i>
+                <span>Files</span>
+              </a>
+            </li>
+            <li>
+              <a class="d-flex align-center fs-14 c-black rad-6 p-10" href="#">
+                <i class="fa-regular fa-credit-card fa-fw"></i>
+                <span>Plans</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+        <!-- SideBar Ends -->
+        <!-- Content Starts -->
+        <div class="content w-full ">
+          <!-- Head Starts -->
+          <div class="header bg-white flex-between p-10">
+            <div class="search  p-relative">
+              <input type="text" class="p-10 rad-8 w-full" placeholder="Typle A Keyword">
+
+            </div>
+            <div class="icons d-flex align-center">
+              <span class="notifaction p-relative">
+                <i class="fa-regular fa-bell fa-lg"></i>
+              </span>
+              <img src="images/avatar.png" alt="avatar">
+            </div>
+          </div>
+          <!-- Head Ends -->
+
+          <section class="dashboard">
+            <h1 class="p-realtive">Dashboard
+              <span class="line"></span>
+            </h1>
+            <!-- Wrapper Starts -->
+            <div class="wrapper d-grid gap-20">
+              <!-- Start Welcome Widget -->
+              <div class="welcome bg-white rad-10 txt-c-mobile block-mobile">
+                <div class="intro p-20 d-flex space-between bg-eee">
+                  <div class="fs-14">
+                    <h2 class="m-0">Welcome</h2>
+                    <p class="c-grey mt-5 mb-20">Elzero</p>
+                  </div>
+                  <img class="hide-mobile" src="images/welcome.png"/>
+                </div>
+                <img src="images/avatar.png" class="avatar" />
+                <div class="body txt-c d-flex gap-20 p-20 mt-20 mb-20 block-mobile">
+                  <div>Osama Elzero <span class="d-block c-grey fs-14 mt-10">Developer</span></div>
+                  <div>80 <span class="d-block c-grey fs-14 mt-10">Projects</span></div>
+                  <div>$8500 <span class="d-block c-grey fs-14 mt-10">Earned</span></div>
+                </div>
+                <a href="profile.html" class="visit d-block fs-14 bg-blue c-white w-fit btn-shape">Profile</a>
+              </div>
+              <!-- End Welcome Widget -->
+
+              <!-- Quick Draft Widget Starts -->
+              <div class="draft bg-white p-20 rad-10">
+                <h2>Quick Draft</h2>
+                <p class="c-grey mt-10 mb-20 fs-15">Write A Draft For Your Ideas</p>
+                <form action="">
+                  <input type="text" placeholder="Title" class="d-block w-full fs-12 bg-eee p-10 rad-6 mb-20">
+                  <textarea placeholder="Your Thought" class="d-block w-full fs-12 p-10 rad-6 bg-eee"></textarea>
+                  <button type="submit" class="save d-block fs-14 bg-blue c-white w-fit btn-shape">Save</button>
+                </form>
+              </div>
+              <!-- Quick Draft Widget Ends -->
+
+              <!-- Targets Widget Starts -->
+              <div class="tragets bg-white rad-10 p-20">
+                <h2>Yearly Targets</h2>
+                <p class="c-grey mt-10 mb-20">Targets Of The Year</p>
+                <!-- Target Row 1 -->
+                <div class="target blue d-flex align-center gap-10 mb-10">
+                  <div class="icon flex-center">
+                    <i class="fa-solid fa-dollar-sign fa-lg"></i>
+                  </div>
+                  <div class="info">
+                    <span class="d-block c-grey">Money</span>
+                    <span class="d-block fw-bold mt-5 mb-10">$20.000</span>
+                    <div class="progress-wrapper">
+                      <div class="progress-bar p-relative" style="width:85%" data-progress="85%"></div>
+                    </div>
+                  </div>
+                </div>
+                <!-- Target Row 2 -->
+                <div class="target orange d-flex align-center gap-10 mb-10">
+                  <div class="icon flex-center">
+                    <i class="fa-solid fa-code fa-lg"></i>
+                  </div>
+                  <div class="info">
+                    <span class="d-block c-grey">Projects</span>
+                    <span class="d-block fw-bold mt-5 mb-10">24</span>
+                    <div class="progress-wrapper">
+                      <div class="progress-bar p-relative" style="width:45%" data-progress="45%"></div>
+                    </div>
+                  </div>
+                </div>
+                <!-- Target Row 3 -->
+                <div class="target green d-flex align-center gap-10 mb-10">
+                  <div class="icon flex-center">
+                    <i class="fa-solid fa-user fa-lg"></i>
+                  </div>
+                  <div class="info">
+                    <span class="d-block c-grey">Team</span>
+                    <span class="d-block fw-bold mt-5 mb-10">12</span>
+                    <div class="progress-wrapper">
+                      <div class="progress-bar p-relative" style="width:70%" data-progress="70%"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>  
+              <!-- Targets Widget Ends -->
+
+              <!-- Tickets Statistics Starts-->
+              <div class="tickets bg-white rad-10 p-20">
+                <h2>Tickets Statistics</h2>
+                <p class="c-grey mt-10 mb-20">Everything About Support Tickets</p>
+                <div class="boxes-wrapper d-flex flex-wrap gap-20">
+                  <!-- box 1 -->
+                  <div class="box p-20 b-eee rad-8 txt-c">
+                    <i class="fa-regular fa-rectangle-list fa-2x c-orange"></i>
+                    <span class="d-block mt-10 mb-10 fw-bold">2500</span>
+                    <span class="c-grey fs-12">Total</span>
+                  </div>
+                  <!-- box 2 -->
+                  <div class="box p-20 b-eee rad-8 txt-c">
+                    <i class="fa-solid fa-spinner fa-2x c-blue"></i>
+                    <span class="d-block mt-10 mb-10 fw-bold">500</span>
+                    <span class="c-grey fs-12">Pending</span>
+                  </div>
+                  <!-- box 3 -->
+                  <div class="box p-20 b-eee rad-8 txt-c">
+                    <i class="fa-regular fa-circle-check fa-2x c-green"></i>
+                    <span class="d-block mt-10 mb-10 fw-bold">1900</span>
+                    <span class="c-grey fs-12">Closed</span>
+                  </div>
+                  <!-- box 4 -->
+                  <div class="box p-20 b-eee rad-8 txt-c">
+                    <i class="fa-regular fa-rectangle-xmark fa-2x c-red"></i>
+                    <span class="d-block mt-10 mb-10 fw-bold">100</span>
+                    <span class="c-grey fs-12">Deleted</span>
+                  </div>
+                </div>
+                
+              </div>
+              <!-- Tickets Statistics Ends-->
+
+              <!-- Latest News Starts -->
+              <div class="latest-news bg-white rad-10 p-20">
+                <h2 class="mb-20">Latest News</h2>
+                <!-- box 1 -->
+                <div class="box flex-center flex-mob-col bb-eee pt-20 gap-10 pb-20">
+                  <img src="images/news-01.png" class="rad-6">
+                  <div class="info">
+                    <h3>Created SASS Section</h3>
+                    <p class="mt-5 c-grey fs-13">New SASS Examples & Tutorials</p>
+                  </div>
+                  <span class="btn-shape bg-eee fs-13 mb-">3 Days Ago</span>
+                </div>
+                <!-- box 2 -->
+                <div class="box flex-center flex-mob-col bb-eee pt-20 gap-10 pb-20">
+                  <img src="images/news-02.png" class="rad-6">
+                  <div class="info">
+                    <h3>Changed The Design</h3>
+                    <p class="mt-5 c-grey fs-13">A Brand New Website Design</p>
+                  </div>
+                  <span class="btn-shape bg-eee fs-13 mb-">5 Days Ago</span>
+                </div>
+                <!-- box 3 -->
+                <div class="box flex-center flex-mob-col bb-eee pt-20 gap-10 pb-20">
+                  <img src="images/news-03.png" class="rad-6">
+                  <div class="info">
+                    <h3>Team Increased</h3>
+                    <p class="mt-5 c-grey fs-13">3 Developers Joined The Team</p>
+                  </div>
+                  <span class="btn-shape bg-eee fs-13 mb-">7 Days Ago</span>
+                </div>
+                <!-- box 4 -->
+                <div class="box flex-center flex-mob-col bb-eee gap-10 pt-20">
+                  <img src="images/news-04.png" class="rad-6">
+                  <div class="info">
+                    <h3>Added Payment Gateway</h3>
+                    <p class="mt-5 c-grey fs-13">Many New Payment Gateways Added</p>
+                  </div>
+                  <span class="btn-shape bg-eee fs-13 mb-">9 Days Ago</span>
+                </div>
+                
+              </div>
+              <!-- Latest News Ends -->
+
+              <!-- Lates Tasks Starts -->
+              <div class="latest-tasks bg-white rad-10 p-20">
+                <h2 class="mb-20">Latest Tasks</h2>
+                <!-- Task 1 -->
+                <div class="task flex-between pb-20 mb-20 bb-eee">
+                  <div class="info">
+                    <h3 class="fs-15">Record One New Video</h3>
+                    <p class="mt-10 c-grey">Record Python Create Exe Project</p>
+                  </div>
+                  <i class="fa-regular fa-trash-can delete"></i>
+                </div>
+                <!-- Task 2 -->
+                <div class="task flex-between pb-20 mb-20 bb-eee">
+                  <div class="info">
+                    <h3 class="fs-15">Write Article</h3>
+                    <p class="mt-10 c-grey">Write Low Level vs High Level Languages</p>
+                  </div>
+                  <i class="fa-regular fa-trash-can delete"></i>
+                </div>
+                <!-- Task 3 -->
+                <div class="task flex-between pb-20 mb-20 bb-eee">
+                  <div class="info">
+                    <h3 class="fs-15">Finish Project</h3>
+                    <p class="mt-10 c-grey">RPublish Academy Programming Project</p>
+                  </div>
+                  <i class="fa-regular fa-trash-can delete"></i>
+                </div>
+                <!-- Task 4 -->
+                <div class="task flex-between pb-20 mb-20 bb-eee">
+                  <div class="info">
+                    <h3 class="fs-15"><del>Attend The Meeting</del></h3>
+                    <p class="mt-10 c-grey"><del>Attend The Project Business Analysis Meeting</del></p>
+                  </div>
+                  <i class="fa-regular fa-trash-can delete"></i>
+                </div>
+                <!-- Task 5 -->
+                <div class="task flex-between">
+                  <div class="info">
+                    <h3 class="fs-15">Finish Lesson</h3>
+                    <p class="mt-10 c-grey">Finish Teaching Flex Box</p>
+                  </div>
+                  <i class="fa-regular fa-trash-can delete"></i>
+                </div>
+              </div>
+              <!-- Lates Tasks Ends -->
+
+              <!-- Search Items Starts -->
+              <div class="items bg-white rad-10 p-20">
+                <h2 class="mb-20">Top Search Items</h2>
+                <!-- item1 -->
+                <div class="item flex-between c-grey mb-20">
+                  <span >Keyword</span>
+                  <span>Search Count</span>
+                </div>
+                <!-- item2 -->
+                <div class="item flex-between pt-10 pb-10 mb-10">
+                  <span class="fw-bold">Programming</span>
+                  <span class="btn-shape bg-eee">220</span>
+                </div>
+                <!-- item2 -->
+                <div class="item flex-between pt-10 pb-10 mb-10">
+                  <span class="fw-bold">JavaScript</span>
+                  <span class="btn-shape bg-eee">220</span>
+                </div>
+                <!-- item3 -->
+                <div class="item flex-between pt-10 pb-10  mb-10">
+                  <span class="fw-bold">PHP</span>
+                  <span class="btn-shape bg-eee">160</span>
+                </div>
+                <!-- item4 -->
+                <div class="item flex-between pt-10 pb-10  mb-10">
+                  <span class="fw-bold">Code</span>
+                  <span class="btn-shape bg-eee">145</span>
+                </div>
+                <!-- item5 -->
+                <div class="item flex-between pt-10 pb-10  mb-10">
+                  <span class="fw-bold">Design</span>
+                  <span class="btn-shape bg-eee">110</span>
+                </div>
+                <!-- item6 -->
+                <div class="item flex-between pt-10 pb-10 ">
+                  <span class="fw-bold">Logic</span>
+                  <span class="btn-shape bg-eee">95</span>
+                </div>
+               
+              </div>
+              <!-- Search Items Ends -->
+              <!-- Latest Uploads Starts -->
+              <div class="latest-uploads bg-white rad-10 p-20">
+                <h2 class="mb-20">Latest Uploads</h2>
+                <!-- Upload 1 -->
+                <div class="upload d-flex align-center gap-10 pb-10 pt-10 bb-eee">
+                  <img src="images/pdf.svg">
+                  <div class="info flex-grow">
+                    <h3>my-file.pdf</h3>
+                    <span class="c-grey mt-5 d-block">Elzero</span>
+                  </div>
+                  <span class="btn-shape bg-eee">2.9mb</span>
+                </div>
+                <!-- Upload 2 -->
+                <div class="upload d-flex align-center gap-10 pb-10 pt-10 bb-eee">
+                  <img src="images/avi.svg">
+                  <div class="info flex-grow">
+                    <h3>My-Video-File.avi</h3>
+                    <span class="c-grey mt-5 d-block">Admin</span>
+                  </div>
+                  <span class="btn-shape bg-eee">4.9mb</span>
+                </div>
+                <!-- Upload 3 -->
+                <div class="upload d-flex align-center gap-10 pb-10 pt-10 bb-eee">
+                  <img src="images/psd.svg">
+                  <div class="info flex-grow">
+                    <h3>My-Psd-File.pdf</h3>
+                    <span class="c-grey mt-5 d-block">Osama</span>
+                  </div>
+                  <span class="btn-shape bg-eee">2.5mb</span>
+                </div>
+                <!-- Upload 4 -->
+                <div class="upload d-flex align-center gap-10 pb-10 pt-10 bb-eee">
+                  <img src="images/zip.svg">
+                  <div class="info flex-grow">
+                    <h3>My-Zip-File.pdf</h3>
+                    <span class="c-grey mt-5 d-block">User</span>
+                  </div>
+                  <span class="btn-shape bg-eee">8.9mb</span>
+                </div>
+                <!-- Upload 5 -->
+                <div class="upload d-flex align-center gap-10 pb-10 pt-10 bb-eee">
+                  <img src="images/pdf.svg">
+                  <div class="info flex-grow">
+                    <h3>My-DLL-File.pdf</h3>
+                    <span class="c-grey mt-5 d-block">Admin</span>
+                  </div>
+                  <span class="btn-shape bg-eee">4.9mb</span>
+                </div>
+                <!-- Upload 6 -->
+                <div class="upload d-flex align-center gap-10 pb-10 pt-10 bb-eee">
+                  <img src="images/eps.svg">
+                  <div class="info flex-grow">
+                    <h3>My-Eps-File.pdf</h3>
+                    <span class="c-grey mt-5 d-block">Designer</span>
+                  </div>
+                  <span class="btn-shape bg-eee">8.9mb</span>
+                </div>
+              </div>
+              <!-- Latest Uploads Ends -->
+
+              <!-- Last Project Progress Starts -->
+              <div class="last-project bg-white rad-10 p-20">
+                <h2 class="mb-20">Last Project Progress</h2>
+                <div>
+                  <p>Got The Project</p>
+                  <p>Started The Project</p>
+                  <p>The Project About To Finish</p>
+                  <p>Test The Project</p>
+                  <p>Finish The Project & Get Money</p>
+                </div>
+              </div>
+              <!-- Last Project Progress Ends -->
+
+              <!-- Reminders Widget Starts -->
+              <div class="reminders bg-white rad-10 p-20">
+                <h2 class="mb-20">Reminders</h2>
+                <!-- Reminer 1 -->
+                <div class="reminder mb-20 blue">
+                  <h3 class="fs-16">Check My Tasks List</h3>
+                  <p class="mt-10 c-grey fs-14">28/09/2022 - 12:00am</p>
+                </div>
+                <!-- Reminer 2 -->
+                <div class="reminder mb-20 green">
+                  <h3 class="fs-16">Check My Projects</h3>
+                  <p class="mt-10 c-grey fs-14">26/10/2022 - 12:00am</p>
+                </div>
+                <!-- Reminer 3 -->
+                <div class="reminder mb-20 orange">
+                  <h3 class="fs-16">Call All My Clients</h3>
+                  <p class="mt-10 c-grey fs-14">05/11/2022 - 12:00am</p>
+                </div>
+                <!-- Reminer 4 -->
+                <div class="reminder  red">
+                  <h3 class="fs-16">Finish The Development Workshop</h3>
+                  <p class="mt-10 c-grey fs-14">20/12/2022 - 12:00am</p>
+                </div>
+              </div>
+              <!-- Reminders Widget Ends -->
+
+              <!-- Latest Post Widget Starts -->
+              <div class="latest-post bg-white rad-10 p-20">
+                <h2 class="mb-20">Latest Post</h2>
+                <div class="post-head d-flex gap-10 align-centerbb-eee pb-20 bb-eee">
+                  <img src="images/avatar.png">
+                  <div class="info">
+                    <h3 class="fs-16">Mohammed Elnesr</h3>
+                    <p class="mt-10 c-grey">About 3 Hours Ago</p>
+                  </div>
+                </div>
+                <div class="content txt-c-mobile pt-20 pb-20 bb-eee">
+                  You can fool all of the people some of the time,
+                   and some of the people all of the time,
+                    but you can't fool all of the people all of the time.
+                </div>
+                <div class="foot pt-20 flex-between">
+                  <div class="hearts c-grey">
+                    <i class="fa-regular fa-heart"></i>
+                    <span>1.8K</span>
+                  </div>
+                  <div class="comments c-grey">
+                    <i class="fa-regular fa-comments"></i>
+                    <span>500</span>
+                  </div>
+                </div>
+              </div>          
+              <!-- Latest Post Widget Ends -->
+              
+              <!-- Start Social Media Stats Widget -->
+              <div class="social-media p-20 bg-white rad-10 p-relative">
+                <h2 class="mt-0 mb-20">Social Media Stats</h2>
+                <div class="box twitter p-15 p-relative mb-10 flex-between">
+                  <i class="fa-brands fa-twitter fa-2x c-white h-full flex-center"></i>
+                  <span>90K Followers</span>
+                  <a class="fs-13 c-white btn-shape" href="#">Follow</a>
+                </div>
+                <div class="box facebook p-15 p-relative mb-10 flex-between">
+                  <i class="fa-brands fa-facebook-f fa-2x c-white h-full flex-center"></i>
+                  <span>2M Like</span>
+                  <a class="fs-13 c-white btn-shape" href="#">Like</a>
+                </div>
+                <div class="box youtube p-15 p-relative mb-10 flex-between">
+                  <i class="fa-brands fa-youtube fa-2x c-white h-full flex-center"></i>
+                  <span>1M Subs</span>
+                  <a class="fs-13 c-white btn-shape" href="#">Subscribe</a>
+                </div>
+                <div class="box linkedin p-15 p-relative mb-10 flex-between">
+                  <i class="fa-brands fa-linkedin fa-2x c-white h-full flex-center"></i>
+                  <span>70K Followers</span>
+                  <a class="fs-13 c-white btn-shape" href="#">Follow</a>
+                </div>
+              </div>
+              <!-- Start End Media Stats Widget -->
+
+
+
+          
+            </div>
+            <!-- Wrapper Ends -->
+            <!-- Projects Starts -->
+            <div class="projects bg-white p-20 rad-10 mt-20">
+              <h2 class="mb-20">Projects</h2>
+              <table>
+                <!-- Table Header -->
+                <thead>
+                  <tr>
+                    <th>Name</th>
+                    <th>Finish Date</th>
+                    <th>Client</th>
+                    <th>Price</th>
+                    <th>Team</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <!-- Table Body -->
+                 <tbody>
+                  <!-- Row 1 -->
+                  <tr>
+                    <td>Ministry Wikipedia</td>
+                    <td>10 May 2025	</td>
+                    <td>Ministry</td>
+                    <td>$5300</td>
+                    <td>
+                      <img src="images/team-01.png">
+                      <img src="images/team-02.png">
+                      <img src="images/team-03.png">
+                      <img src="images/team-04.png">
+                    </td>
+                    <td >
+                      <button class="btn-shape bg-orange c-white fs-14">Pending</button>
+                    </td>
+                  </tr>
+                  <!-- Row 2 -->
+                  <tr>
+                    <td>Elnesr Shop</td>
+                    <td>12 Dec 2024</td>
+                    <td>Elnesr Company	</td>
+                    <td>$1500</td>
+                    <td>
+                      <img src="images/team-01.png">
+                      <img src="images/team-03.png">
+                      <img src="images/team-04.png">
+                    </td>
+                    <td >
+                      <button class="btn-shape bg-blue c-white fs-14">In Progress</button>
+                    </td>
+                  </tr>
+                  <!-- Row 3 -->
+                  <tr>
+                    <td>Bouba App	</td>
+                    <td>09 Nov 2023	</td>
+                    <td>Bouba</td>
+                    <td>$800</td>
+                    <td>
+                      <img src="images/team-02.png">
+                      <img src="images/team-04.png">
+                    </td>
+                    <td >
+                      <button class="btn-shape bg-green c-white fs-14">Completed</button>
+                    </td>
+                  </tr>
+                  <!-- Row 4 -->
+                  <tr>
+                    <td>Sayed Website</td>
+                    <td>24 May 2021	</td>
+                    <td>Sayed</td>
+                    <td>$750</td>
+                    <td>
+                      <img src="images/team-02.png">
+                      <img src="images/team-04.png">
+                    </td>
+                    <td >
+                      <button class="btn-shape bg-green c-white fs-14">Completed</button>
+                    </td>
+                  </tr>
+                  <!-- Row 5 -->
+                  <tr>
+                    <td>Arena Application</td>
+                    <td>01 Mar 2021	</td>
+                    <td>Arena Company</td>
+                    <td>$2600</td>
+                    <td>
+                      <img src="images/team-02.png">
+                      <img src="images/team-01.png">
+                      <img src="images/team-04.png">
+                    </td>
+                    <td >
+                      <button class="btn-shape bg-red c-white fs-14">Rejcted</button>
+                    </td>
+                  </tr>
+                  <!-- Row 6 -->
+                  <tr>
+                    <td>Mahmoud Website	</td>
+                    <td>22 May 2021	</td>
+                    <td>Mahmoud</td>
+                    <td>Mahmoud</td>
+                    <td>
+                      <img src="images/team-01.png">
+                      <img src="images/team-03.png">
+                    </td>
+                    <td >
+                      <button class="btn-shape bg-green c-white fs-14">Completed</button>
+                    </td>
+                  </tr>
+                 </tbody>
+              </table>
+            </div>
+            <!-- Projects Ends -->
+          </section>
+
+        </div>   
+        <!-- Content Ends -->
+      </div>
+  </body>
+</html>

@@ -1,0 +1,217 @@
+/* ========== Import Fonts ========== */
+@import url(https://fonts.googleapis.com/css?family=Montserrat:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+
+/* ========== CSS Variables ========== */
+:root {
+  --primary-color: #2b5876;
+  --secondary-color: #4e4376;
+  --weak-color: #fc8181;
+  --medium-color: #fbd38d;
+  --strong-color: #68d391;
+}
+
+/* ========== Reset & Base ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+}
+*:focus {
+  outline: none;
+}
+
+/* ========== Body Styles ========== */
+body {
+  background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+  font-family: "Montserrat", sans-serif;
+}
+
+/* ========== Container Styles ========== */
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 6%;
+}
+
+/* ========== Generator Box ========== */
+.container .generator {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  padding: 30px min(6%, 30px);
+  width: min(100%, 450px);
+}
+
+/* ========== Title ========== */
+.generator > h3 {
+  font-size: 30px;
+  font-weight: bolder;
+  text-align: center;
+  margin-bottom: 30px;
+  position: relative;
+  color: var(--primary-color);
+}
+.generator > h3::before {
+  content: '';
+  height: 3px;
+  width: min(80%, 200px);
+  border-radius: 5px;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -5px;
+  background: var(--secondary-color);
+}
+
+/* ========== Password Display Area ========== */
+.generator .password-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  background: transparent;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  margin-bottom: 40px;
+  padding: 15px 10px;
+}
+.generator .password-wrapper span {
+  color: #4a5568;
+  font-weight: 600;
+  letter-spacing: 2px;
+  font-size: 14px;
+}
+#copy-btn {
+  cursor: pointer;
+  color: #718096;
+  font-size: 1.1rem;
+}
+#copy-btn:hover {
+  color: var(--primary-color);
+}
+
+/* ========== Options Panel ========== */
+.options-wrapper {
+  background: #eee;
+  padding: 20px 5%;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+.options-wrapper .option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  gap: 10px;
+}
+.options-wrapper .option label {
+  color: #4a5568;
+  font-weight: 500;
+  margin-right: 2px;
+}
+
+/* ========== Password Length Slider ========== */
+.option.password input[type="range"] {
+  accent-color: var(--primary-color);
+  height: 5px;
+  cursor: pointer;
+  flex: 1;
+}
+.option.password span {
+  color: var(--primary-color);
+  padding: 4px 8px;
+  background: rgb(43 88 118 / 20%);
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* ========== Checkboxes Styles ========== */
+.option:not(:first-of-type) input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--primary-color);
+  appearance: none;
+  border-radius: 4px;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.3s;
+  color: white;
+}
+input[type="checkbox"]:checked {
+  background-color: var(--primary-color);
+}
+input[type="checkbox"]:checked::after {
+  content: "\2714";
+  position: absolute;
+  color: white;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 12px;
+}
+
+/* ========== Generate Button ========== */
+.generator #generate-btn {
+  width: 100%;
+  padding: 15px 25px;
+  border-radius: 12px;
+  border: none;
+  font-size: 18px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 30px 0;
+  background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+  transition: 0.3s;
+}
+.generator #generate-btn:hover {
+  transform: translateY(-3px) scale(0.99);
+}
+
+/* ========== Password Strength Info ========== */
+.password-strength .info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 5px;
+}
+.password-strength .info h3 {
+  color: #4a5568;
+  font-size: 16px;
+  font-weight: 600;
+}
+.password-strength .info span {
+  color: var(--primary-color);
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* ========== Strength Progress Bar ========== */
+.password-strength .progress {
+  height: 10px;
+  background-color: #edf2f7;
+  border-radius: 5px;
+  margin-top: 0.5rem;
+  overflow: hidden;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+.password-strength .progress .progress-bar {
+  height: 100%;
+  width: 0;
+  min-width: 5%;
+}
+
+/* ========== Strength Levels ========== */
+.progress-bar.weak {
+  background-color: var(--weak-color);
+}
+.progress-bar.medium {
+  background-color: var(--medium-color);
+}
+.progress-bar.strong {
+  background-color: var(--strong-color);
+}

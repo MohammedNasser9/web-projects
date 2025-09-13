@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Restaurant website showcasing our delicious dishes, menu, reviews, and online ordering.">
+    <meta name="keywords" content="Restaurant, Food, Menu, Order, Pizza, Burger, Pasta">
+    <meta name="author" content="Elnesr Developer">
+
+    <title>Restaurant</title>
+    <!-- Swipper Link -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!-- icons link cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!-- css file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Start Header -->
+    <header class="header">
+        <div class="logo">
+            <i class="fa-solid fa-utensils"><span>Resta.</span></i>
+        </div>
+
+        <nav class="nav-bar">
+            <a href="#home" class="active">home</a>
+            <a href="#dishes">dishes</a>
+            <a href="#about">about</a>
+            <a href="#menu">menu</a>
+            <a href="#review">review</a>
+            <a href="#order">order</a>
+        </nav>
+        <div class="icons">
+            <i class="fa-solid fa-bars" id="menubars"></i>
+            <i class="fa-solid fa-magnifying-glass" id="search"></i>
+            <a class="fa-solid fa-heart"></a>
+            <a class="fa-solid fa-cart-shopping"></a>
+        </div>
+    </header>
+    <!-- End Header -->
+
+    <!-- Start Search Form -->
+    <form id="frm-search">
+        <input type="search" id="search-inp" placeholder="search here...">
+        <label for="search-inp" class="fa-solid fa-magnifying-glass"></label>
+        <a class="fa-solid fa-times hide-form"></a>
+    </form>
+    <!-- End Search Form -->
+
+    <!-- Start Home Section -->
+    <section class="swiper home" id="home">
+
+        <div class="swiper-wrapper container">
+            <div id="one" class="swiper-slide slide active">
+                <div class="content">
+                    <span>our special dish</span>
+                    <h3>Fried Chicken</h3>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nulla consectetur saepe fugiat
+                        assumenda quas quos dolorum suscipit iusto atque officia.</p>
+                    <button class="gen-btn">Order Now</button>
+                </div>
+                <div class="image">
+                    <img src="images/menu/steak.avif" alt="">
+                </div>
+            </div>
+            <div id="two" class="swiper-slide slide">
+                <div class="content">
+                    <span>our special dish</span>
+                    <h3>Smooth Pizza</h3>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nulla consectetur saepe fugiat
+                        assumenda quas quos dolorum suscipit iusto atque officia.</p>
+                    <button class="gen-btn">Order Now</button>
+                </div>
+                <div class="image">
+                    <img src="images/menu/pizza.avif" alt="">
+                </div>
+            </div>
+            <div id="three" class="swiper-slide slide">
+                <div class="content">
+                    <span>our special dish</span>
+                    <h3>Sauce Pasta</h3>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nulla consectetur saepe fugiat
+                        assumenda quas quos dolorum suscipit iusto atque officia.</p>
+                    <button class="gen-btn">Order Now</button>
+                </div>
+                <div class="image">
+                    <img src="images/menu/pasta.avif" alt="">
+                </div>
+            </div>
+        </div>
+        <div class="swiper-pagination"></div>
+        <!-- <div class="trans">
+            <span id="one" class="active"></span>
+            <span id="two"></span>
+            <span id="three"></span>
+        </div> -->
+    </section>
+    <!-- End Home Section -->
+
+    <!-- Start Dishes Section -->
+    <section class="dishes" id="dishes">
+        <div class="main-title">
+            <span>Our Dishes</span>
+            <h3>Popular Dishes</h3>
+        </div>
+        <div class="container">
+            <div class="box">
+                <i class="fa-solid fa-heart"></i>
+                <i class="fa-solid fa-eye"></i>
+                <img src="images/Dishes/joseph-gonzalez-zcUgjyqEwe8-unsplash.jpg">
+                <h3>tasy food</h3>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                    <i class="fa-regular fa-star"></i>
+                </div>
+                <span>$43.99</span>
+                <a href="#" class="gen-btn">Add to Cart</a>
+            </div>
+            <div class="box">
+                <i class="fa-solid fa-heart"></i>
+                <i class="fa-solid fa-eye"></i>
+                <img src="images/Dishes/joseph-gonzalez-zcUgjyqEwe8-unsplash.jpg">
+                <h3>tasy food</h3>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                    <i class="fa-regular fa-star"></i>
+                </div>
+                <span>$43.99</span>
+                <a href="#" class="gen-btn">Add to Cart</a>
+            </div>
+            <div class="box">
+                <i class="fa-solid fa-heart"></i>
+                <i class="fa-solid fa-eye"></i>
+                <img src="images/Dishes/joseph-gonzalez-zcUgjyqEwe8-unsplash.jpg">
+                <h3>tasy food</h3>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                    <i class="fa-regular fa-star"></i>
+                </div>
+                <span>$43.99</span>
+                <a href="#" class="gen-btn">Add to Cart</a>
+            </div>
+            <div class="box">
+                <i class="fa-solid fa-heart"></i>
+                <i class="fa-solid fa-eye"></i>
+                <img src="images/Dishes/joseph-gonzalez-zcUgjyqEwe8-unsplash.jpg">
+                <h3>tasy food</h3>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                    <i class="fa-regular fa-star"></i>
+                </div>
+                <span>$43.99</span>
+                <a href="#" class="gen-btn">Add to Cart</a>
+            </div>
+            <div class="box">
+                <i class="fa-solid fa-heart"></i>
+                <i class="fa-solid fa-eye"></i>
+                <img src="images/Dishes/joseph-gonzalez-zcUgjyqEwe8-unsplash.jpg">
+                <h3>tasy food</h3>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                    <i class="fa-regular fa-star"></i>
+                </div>
+                <span>$43.99</span>
+                <a href="#" class="gen-btn">Add to Cart</a>
+            </div>
+            <div class="box">
+                <i class="fa-solid fa-heart"></i>
+                <i class="fa-solid fa-eye"></i>
+                <img src="images/Dishes/joseph-gonzalez-zcUgjyqEwe8-unsplash.jpg">
+                <h3>tasy food</h3>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                    <i class="fa-regular fa-star"></i>
+                </div>
+                <span>$43.99</span>
+                <a href="#" class="gen-btn">Add to Cart</a>
+            </div>
+        </div>
+    </section>
+    <!-- End Dishes Section -->
+
+    <!-- Start About Section -->
+    <section class="about" id="about">
+        <div class="main-title">
+            <span>about us</span>
+            <h3>why choose us?</h3>
+        </div>
+        <div class="container">
+            <div class="image">
+                <img src="images/about/about.avif" alt="about">
+            </div>
+            <div class="content">
+                <h3>best food in the country</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit debitis vero, reiciendis quae, sunt
+                    recusandae illum officiis, unde quam accusantium illo ullam veniam suscipit! Perspiciatis suscipit
+                    modi debitis cumque hic laudantium sint excepturi, deserunt accusantium!</p>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Obcaecati numquam explicabo iste esse
+                    beatae harum placeat excepturi, minima necessitatibus illo?</p>
+                <div class="icons-wrapper">
+                    <div class="box">
+                        <i class="fa-solid fa-truck"></i>
+                        <span>free delivery</span>
+                    </div>
+                    <div class="box">
+                        <i class="fa-solid fa-dollar-sign"></i>
+                        <span>easy payments</span>
+                    </div>
+                    <div class="box">
+                        <i class="fa-solid fa-headset"></i>
+                        <span>37/9 service</span>
+                    </div>
+                </div>
+                <a href="#" class="gen-btn">Learn More</a>
+            </div>
+        </div>
+    </section>
+    <!-- Start About Section -->
+
+    <!-- Start Menu Section -->
+    <section class="menu" id="menu">
+        <div class="main-title">
+            <span>our menu</span>
+            <h3>today's special</h3>
+        </div>
+        <div class="container">
+            <div class="box">
+                <i class="fa-solid fa-heart"></i>
+                <img src="images/menu/pizza.avif" alt="pizza">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                    <i class="fa-regular fa-star"></i>
+                </div>
+                <h3>delicious food</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid quos sint neque nulla quod
+                    voluptatem!</p>
+                <a href="#" class="gen-btn">add to cart</a>
+                <span>21.77$</span>
+            </div>
+            <div class="box">
+                <i class="fa-solid fa-heart"></i>
+                <img src="images/menu/burger.avif" alt="pizza">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                    <i class="fa-regular fa-star"></i>
+                </div>
+                <h3>delicious food</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid quos sint neque nulla quod
+                    voluptatem!</p>
+                <a href="#" class="gen-btn">add to cart</a>
+                <span>21.77$</span>
+            </div>
+            <div class="box">
+                <i class="fa-solid fa-heart"></i>
+                <img src="images/menu/pasta.avif" alt="pizza">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                    <i class="fa-regular fa-star"></i>
+                </div>
+                <h3>delicious food</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid quos sint neque nulla quod
+                    voluptatem!</p>
+                <a href="#" class="gen-btn">add to cart</a>
+                <span>21.77$</span>
+            </div>
+            <div class="box">
+                <i class="fa-solid fa-heart"></i>
+                <img src="images/menu/steak.avif" alt="pizza">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                    <i class="fa-regular fa-star"></i>
+                </div>
+                <h3>delicious food</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid quos sint neque nulla quod
+                    voluptatem!</p>
+                <a href="#" class="gen-btn">add to cart</a>
+                <span>21.77$</span>
+            </div>
+            <div class="box">
+                <i class="fa-solid fa-heart"></i>
+                <img src="images/menu/sushi.avif" alt="pizza">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                    <i class="fa-regular fa-star"></i>
+                </div>
+                <h3>delicious food</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid quos sint neque nulla quod
+                    voluptatem!</p>
+                <a href="#" class="gen-btn">add to cart</a>
+                <span>21.77$</span>
+            </div>
+            <div class="box">
+                <i class="fa-solid fa-heart"></i>
+                <img src="images/menu/fish.avif" alt="pizza">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                    <i class="fa-regular fa-star"></i>
+                </div>
+                <h3>delicious food</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid quos sint neque nulla quod
+                    voluptatem!</p>
+                <a href="#" class="gen-btn">add to cart</a>
+                <span>21.77$</span>
+            </div>
+            <div class="box">
+                <i class="fa-solid fa-heart"></i>
+                <img src="images/menu/burger.avif" alt="pizza">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                    <i class="fa-regular fa-star"></i>
+                </div>
+                <h3>delicious food</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid quos sint neque nulla quod
+                    voluptatem!</p>
+                <a href="#" class="gen-btn">add to cart</a>
+                <span>21.77$</span>
+            </div>
+            <div class="box">
+                <i class="fa-solid fa-heart"></i>
+                <img src="images/menu/sweet.avif" alt="pizza">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                    <i class="fa-regular fa-star"></i>
+                </div>
+                <h3>delicious food</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid quos sint neque nulla quod
+                    voluptatem!</p>
+                <a href="#" class="gen-btn">add to cart</a>
+                <span>21.77$</span>
+            </div>
+            <div class="box">
+                <i class="fa-solid fa-heart"></i>
+                <img src="images/menu/bread.avif" alt="pizza">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                    <i class="fa-regular fa-star"></i>
+                </div>
+                <h3>delicious food</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid quos sint neque nulla quod
+                    voluptatem!</p>
+                <a href="#" class="gen-btn">add to cart</a>
+                <span>21.77$</span>
+            </div>
+        </div>
+        </div>
+    </section>
+    <!-- End Menu Section -->
+
+    <!-- Start Review Section -->
+    <section class="review" id="review">
+        <div class="main-title">
+            <span>customers's review</span>
+            <h3>what they say</h3>
+        </div>
+        <div class="swiper container">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide box">
+                    <i class="fas fa-quote-right"></i>
+                    <div class="user">
+                        <img src="images/review/avatar-01.png">
+                        <div class="user-info">
+                            <h3>Amr Mohmad</h3>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis, pariatur nam. Quo sunt nihil sed
+                        quam iusto. Nobis voluptate illum consequatur nesciunt, quidem voluptates fuga quas quam
+                        molestias repellendus suscipit.</p>
+
+                </div>
+                <div class="swiper-slide box">
+                    <i class="fas fa-quote-right"></i>
+                    <div class="user">
+                        <img src="images/review/avatar-02.png">
+                        <div class="user-info">
+                            <h3>Amr Mohmad</h3>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis, pariatur nam. Quo sunt nihil sed
+                        quam iusto. Nobis voluptate illum consequatur nesciunt, quidem voluptates fuga quas quam
+                        molestias repellendus suscipit.</p>
+
+                </div>
+                <div class="swiper-slide box">
+                    <i class="fas fa-quote-right"></i>
+                    <div class="user">
+                        <img src="images/review/avatar-03.png">
+                        <div class="user-info">
+                            <h3>Amr Mohmad</h3>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis, pariatur nam. Quo sunt nihil sed
+                        quam iusto. Nobis voluptate illum consequatur nesciunt, quidem voluptates fuga quas quam
+                        molestias repellendus suscipit.</p>
+
+                </div>
+                <div class="swiper-slide box">
+                    <i class="fas fa-quote-right"></i>
+                    <div class="user">
+                        <img src="images/review/avatar-04.png">
+                        <div class="user-info">
+                            <h3>Amr Mohmad</h3>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis, pariatur nam. Quo sunt nihil sed
+                        quam iusto. Nobis voluptate illum consequatur nesciunt, quidem voluptates fuga quas quam
+                        molestias repellendus suscipit.</p>
+
+                </div>
+                <div class="swiper-slide box">
+                    <i class="fas fa-quote-right"></i>
+                    <div class="user">
+                        <img src="images/review/avatar-05.png">
+                        <div class="user-info">
+                            <h3>Amr Mohmad</h3>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis, pariatur nam. Quo sunt nihil sed
+                        quam iusto. Nobis voluptate illum consequatur nesciunt, quidem voluptates fuga quas quam
+                        molestias repellendus suscipit.</p>
+
+                </div>
+                <div class="swiper-slide box">
+                    <i class="fas fa-quote-right"></i>
+                    <div class="user">
+                        <img src="images/review/avatar-06.png">
+                        <div class="user-info">
+                            <h3>Amr Mohmad</h3>
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis, pariatur nam. Quo sunt nihil sed
+                        quam iusto. Nobis voluptate illum consequatur nesciunt, quidem voluptates fuga quas quam
+                        molestias repellendus suscipit.</p>
+
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+    <!-- End Review Section -->
+
+    <!-- Start Order Section -->
+    <section class="order" id="order">
+        <div class="main-title">
+            <span>order now</span>
+            <h3>free and fast</h3>
+        </div>
+        <div class="container">
+            <form action="#">
+                <div class="box">
+                    <div class="input">
+                        <label for="name">your name</label>
+                        <input type="text" id="name" placeholder="name">
+                    </div>
+                    <div class="input">
+                        <label for="_order">your order</label>
+                        <input type="text" id="_order" placeholder="order">
+                    </div>
+                    <div class="input">
+                        <label for="price">how much</label>
+                        <input type="text" id="price" placeholder="price">
+                    </div>
+                    <div class="input">
+                        <label for="add">your address</label>
+                        <textarea id="add" placeholder="enter your address"></textarea>
+                    </div>
+                </div>
+                <div class="box">
+                    <div class="input">
+                        <label for="number">your number</label>
+                        <input type="number" id="number" placeholder="number">
+                    </div>
+                    <div class="input">
+                        <label for="food">additional food</label>
+                        <input type="text" id="food" placeholder="food">
+                    </div>
+                    <div class="input">
+                        <label for="date">date and time</label>
+                        <input type="date" id="date" placeholder="date">
+                    </div>
+                    <div class="input">
+                        <label for="message">your message</label>
+                        <textarea id="message" placeholder="enter your message"></textarea>
+                    </div>
+                </div>
+            </form>
+            <a href="#" class="gen-btn">Order now</a>
+        </div>
+    </section>
+    <!-- End Order Section -->
+
+    <!-- Start Contact Section -->
+    <section class="contact">
+        <div class="container">
+            <div class="box">
+                <h3>locations</h3>
+                <a href="#">Egypt</a>
+                <a href="#">USA</a>
+                <a href="#">German</a>
+                <a href="#">Japan</a>
+                <a href="#">USE</a>
+            </div>
+            <div class="box">
+                <h3>quick links</h3>
+                <a href="#">home</a>
+                <a href="#">dishes</a>
+                <a href="#">about</a>
+                <a href="#">menu</a>
+                <a href="#">review</a>
+                <a href="#">order</a>
+            </div>
+            <div class="box">
+                <h3>contact info</h3>
+                <a href="#">+20-109-454-0121</a>
+                <a href="#">+20-114-897-234</a>
+                <a href="#">momo.capo754@gmail.com</a>
+                <a href="#">hamo741@yahoo.com</a>
+                <a href="#">Egypt,Mansoura,Ghamr</a>
+            </div>
+            <div class="box">
+                <h3>follow us</h3>
+                <a href="#">facebook</a>
+                <a href="#">twitter</a>
+                <a href="#">instagram</a>
+                <a href="#">linkedin</a>
+            </div>
+        </div>
+    </section>
+    <!-- End Contact Section -->
+
+    <!-- Start Footer -->
+    <footer>
+        <h3>copyright @ 2025 By <span>Elnesr</span> devloper</h3>
+    </footer>
+    <!-- End Footer -->
+
+
+
+
+    <!-- Custom Swipper -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Custom js file -->
+    <script src="main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Expense Tracker</title>
+
+  <!-- ===== Google Fonts: Poppins ===== -->
+  <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet" />
+
+  <!-- ===== Main CSS File ===== -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== Main Container ========== -->
+  <div class="container">
+    <div class="tracker">
+
+      <!-- ===== App Title ===== -->
+      <h1>Expense Tracker</h1>
+
+      <!-- ========== Budget Overview Section ========== -->
+      <div class="budget">
+
+        <!-- === Balance Display === -->
+        <div class="balance-box">
+          <h3>Your Balance</h3>
+          <span id="balance-amount">$620.00</span>
+        </div>
+
+        <!-- === Summary: Income & Expenses === -->
+        <div class="summary">
+
+          <!-- == Income Box == -->
+          <div class="box" id="income-box">
+            <h4>Income</h4>
+            <span class="money" id="income-amount">$840.00</span>
+          </div>
+
+          <!-- == Expense Box == -->
+          <div class="box" id="expense-box">
+            <h4>Expenses</h4>
+            <span class="money" id="expense-amount">$220.00</span>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ========== Transactions Section ========== -->
+      <div class="transactions-section">
+
+        <!-- === List of Transactions === -->
+        <div class="list flex-item">
+          <h3>Transactions</h3>
+
+          <!-- === Transaction Items Container === -->
+          <div class="items" id="items">
+            <!-- =========== here some items by js -->
+          </div>
+        </div>
+
+        <!-- === Add New Transaction Form === -->
+         <div class="form-wrapper">
+
+           <form action="#" id="form-container" validate>
+             <h3>Add Transaction</h3>
+   
+             <!-- == Description Input == -->
+             <label for="description">Description</label>
+             <input id="description" type="text" placeholder="Enter description" required/>
+   
+             <!-- == Amount Input == -->
+             <label for="amount">Amount</label>
+             <input id="amount" type="number" placeholder="Enter amount" required/>
+   
+             <!-- == Expense Notice == -->
+             <p class="notice">Use negative (-) for expenses</p>
+   
+             <!-- == Submit Button == -->
+             <button type="submit" id="submit-btn">Add Transaction</button>
+           </form>
+         </div>
+
+      </div> <!-- End of transactions-section -->
+
+    </div> <!-- End of tracker -->
+  </div> <!-- End of container -->
+
+  <!-- ===== JavaScript File ===== -->
+  <script src="script.js"></script>
+
+</body>
+</html>

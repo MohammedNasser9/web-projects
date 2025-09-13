@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To Do</title>
+
+  <!--  Font Awesome Icons CDN (v6.7.2) -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <!--  Main CSS File -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!--  Main App Container -->
+  <div class="app-container">
+
+    <!--  App Header with Title and Date -->
+    <header>
+      <h2>
+        <i class="fas fa-check-circle"></i>
+        My Tasks
+      </h2>
+      <p id="date">Wednesday, Jul 9</p>
+    </header>
+
+    <!--  Input Section: Add New Task -->
+    <div class="input-container">
+      <input type="text" placeholder="What do you want to do?" />
+      <button id="add-task">
+        <i class="fas fa-plus"></i>
+      </button>
+    </div>
+
+    <!--  Filter Tabs: All / Active / Completed -->
+    <div class="filters">
+      <span id="all" class="filter active">All</span>
+      <span id="active" class="filter">Active</span>
+      <span id="completed" class="filter">Completed</span>
+    </div>
+
+    <!--  Task List & Empty State Container -->
+    <div class="tasks-container" id="">
+
+      <!--  Task List (hidden by default) -->
+      <ul id="tasks-list" class="tasks-list">
+        <li class="task-item" data-tab = 'active'>
+          <input type="checkbox" class="checkbox"/>
+          <p class="task-text">Test Task</p>
+          <button class="delete-btn">
+              <i class="fas fa-times"></i>
+          </button>
+        </li>
+      </ul>
+
+      <!--  Empty State: Appears when no tasks -->
+      <div id="empty-state">
+        <i class="fas fa-clipboard-list"></i>
+        <p>No tasks here yet</p>
+      </div>
+
+      <!--  Footer: Tasks Count + Clear Button -->
+      <footer>
+        <p><span id="items-left">0</span> items left</p>
+        <button id="clear-btn">Clear completed</button>
+      </footer>
+    </div>
+
+  </div>
+
+  <!--  Main JavaScript File -->
+  <script src="script.js"></script>
+
+</body>
+</html>

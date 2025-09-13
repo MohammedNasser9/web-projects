@@ -1,0 +1,232 @@
+/* =======================
+   Root Variables
+========================== */
+:root {
+    --primary: #7749f8;
+    --primary-light: #9775fa;
+    --dark: #212529;
+    --light: #f8f9fa;
+    --gray: #868e96;
+    --danger: #fa5252;
+    --success: #40c057;
+    --border: #e9ecef;
+}
+
+/* =======================
+   Global Reset
+========================== */
+* {
+    margin: 0; padding: 0;
+    outline: none; border: none;
+    box-sizing: border-box;
+    color: inherit;
+}
+*:focus {
+    outline: none;
+}
+ul {
+    list-style-type: none;
+}
+.hidden {
+    display: none;
+}
+
+/* =======================
+   Body Styling
+========================== */
+body {
+    font-family: sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #ededed;
+    padding-inline: 6%;
+}
+
+/* =======================
+   Main App Container
+========================== */
+.app-container {
+    width: min(100%, 500px);
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, .1);
+}
+
+/* =======================
+   Header Styling
+========================== */
+header {
+    background: var(--primary);
+    padding: 25px;
+    color: white;
+}
+header p {
+    font-size: 13px;
+    margin-top: 5px;
+    font-weight: 500;
+}
+
+/* =======================
+    Input Section
+========================== */
+.input-container {
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.input-container input {
+    padding: 12px;
+    flex: 1;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+    font-size: 16px;
+    transition: .3s;
+}
+.input-container input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(119, 73, 248, 0.15);
+}
+.input-container button {
+    background: var(--primary);
+    border-radius: 6px;
+    width: 40px;
+    height: 40px;
+    color: white;
+    cursor: pointer;
+    transition: .3s;
+}
+.input-container button:hover {
+    background: var(--primary-light);
+}
+
+/* =======================
+    Filters Section
+========================== */
+.filters {
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    padding: 10px 20px;
+    display: flex;
+    gap: 10px;
+    color: var(--gray);
+}
+.filters .filter {
+    transition: .3s;
+    padding: 5px;
+    border-bottom: 2px solid transparent;
+    cursor: pointer;
+}
+.filters .filter:hover {
+    color: var(--primary);
+}
+.filters .filter.active {
+    color: var(--primary);
+    border-bottom-color: var(--primary);
+}
+
+/* =======================
+   Task Items List
+========================== */
+.tasks-list {
+    max-height: 300px;
+    overflow-y: auto;
+}
+.tasks-list .task-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 20px;
+}
+.tasks-list .task-item:hover {
+    background: #eee;
+}
+
+/* Checkbox Styling */
+.tasks-list .task-item input {
+    appearance: none;
+    width: 16px;
+    height: 16px;
+    border: 1px solid var(--gray);
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.tasks-list .task-item input:checked {
+    background-color: var(--success);
+    color: white;
+    border: none;
+}
+.tasks-list .task-item input:checked::after {
+    content: '✔';
+}
+
+/* Completed Task Style */
+.tasks-list .task-item input:checked + .task-text {
+    color: var(--gray);
+    text-decoration: line-through;
+}
+
+/* Task Text */
+.tasks-list .task-item .task-text {
+    flex: 1;
+    font-size: 15px;
+}
+
+/* Delete Button Visibility */
+.tasks-list .task-item button {
+    opacity: 0;
+    transition: .3s;
+}
+.tasks-list .task-item:hover button {
+    opacity: 1;
+    cursor: pointer;
+    color: var(--gray);
+}
+.tasks-list .task-item button:hover {
+    color: var(--danger);
+}
+.tasks-list .task-item button i {
+    font-size: 16px;
+}
+
+/* =======================
+   Empty State
+========================== */
+.tasks-container #empty-state {
+    padding: 60px 0;
+    text-align: center;
+    color: var(--gray);
+}
+.tasks-container #empty-state i {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+.tasks-container #empty-state p {
+    font-size: 14px;
+}
+
+/* =======================
+   Footer: Summary
+========================== */
+footer {
+    display: flex;
+    border-top: 1px solid var(--border);
+    padding: 15px 20px;
+    align-items: center;
+    justify-content: space-between;
+    color: var(--gray);
+    font-size: 14px;
+}
+footer button {
+    transition: .3s;
+    cursor: pointer;
+}
+footer button:hover {
+    color: var(--danger);
+}

@@ -1,0 +1,257 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+*:focus{
+    outline: none;
+}
+html{
+    font-size: 62.5%;
+}
+
+body{
+    font-family: "Poppins", sans-serif;
+      overflow-x: hidden;
+
+}
+.container{
+    padding: 2rem 9% ;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:linear-gradient(135deg, #2e8b57, #a8d5ba);
+    width: 100%; 
+}
+@media (max-width:991px){
+    .container{
+        padding: 2rem 6%;
+    }
+}
+@media (max-width:767px){
+    .container{
+        padding: 2rem 3%;
+    }
+}
+.container .tracker{
+    background: white;
+    border: 1px solid #e7e7e7;
+    border-radius: 1.2rem;
+    box-shadow: 0 4px 8px rgba(0,0,0,.3);
+    padding: 2rem;
+    width: min(100%,900px)
+}
+.container .tracker > h1{
+    text-align: center;
+    font-size: 3rem;
+}
+.container .tracker .budget{
+    margin: 2rem 0 2.5rem;
+    padding: 1.5rem;
+    background: linear-gradient(135deg, #a8d5ba, #6b8e23);
+    text-align: center;
+    border-radius: 1.2rem;
+
+}
+.container .tracker .budget .balance-box{
+    margin-bottom: 1.5rem;
+}
+.container .tracker .budget .balance-box > h3{
+    color: #2d3748;
+    margin-bottom: 1rem;
+    font-size: 1.4rem;
+}
+.container .tracker .budget .balance-box span{
+    font-size: 2.6rem;
+    font-weight: 600;
+    color: #122;
+}
+.container .tracker .budget .summary{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+.container .tracker .budget .summary .box{
+    background-color: white;
+    flex: 1 1 180px;
+    border-radius: 1.2rem;
+    padding: 2rem 0;
+    transition: .3s;
+}
+.container .tracker .budget .summary .box:hover{
+    transform: translateY(-.3rem);
+}
+.container .tracker .budget .summary .box#expense-box{
+    color: #dc2626;
+}
+.container .tracker .budget .summary .box#income-box{
+    color: #059669;
+}
+.container .tracker .budget .summary .box h4{
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+.container .tracker .budget .summary .box .money{
+    font-size: 2.4rem;
+    font-weight: 600;
+}
+
+.transactions-section{
+    display: flex;  
+    gap: .5rem;
+}
+@media(max-width:767px){
+    .transactions-section{
+        flex-direction: column; 
+    }
+
+}
+.transactions-section .list{
+    flex-grow: 5;
+    padding-right: 1.5rem;
+    max-height: 50rem;
+}
+.transactions-section .list > h3{
+    color: #2d3748;
+    font-size: 1.3rem;
+    font-weight: 600;
+    letter-spacing: .5px;
+    margin-bottom: 1.5rem;
+    margin-top: 0rem;
+}
+.transactions-section .list .items{
+    padding-right: 1rem;
+    max-height: 25rem;
+    overflow-y: auto;
+}
+.transactions-section .list .items .item{
+    transition: .3s;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem;
+    padding-right: 5rem;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+    background: #fff;
+    margin-bottom: 1rem;
+    border-radius: 1rem;
+    font-size: 1.2rem;
+    position: relative;
+}
+.transactions-section .list .items::-webkit-scrollbar {
+  width: 6px;
+}
+
+.transactions-section .list .items::-webkit-scrollbar-track {
+  background: #e8f5e9;
+  border-radius: 10px;
+}
+
+.transactions-section .list .items::-webkit-scrollbar-thumb {
+  background-color: #79a371;
+  border-radius: 10px;
+  transition: background-color 0.3s ease;
+  cursor: grab; /* 👈 Add this to show hand icon when user hovers */
+}
+
+.transactions-section .list .items::-webkit-scrollbar-thumb:active {
+  cursor: grabbing; /* 👈 Change cursor while holding (dragging) */
+}
+
+.transactions-section .list .items::-webkit-scrollbar-thumb:hover {
+  background-color: #508868;
+}
+
+.transactions-section .list .items .item.positive{
+    border-right: 4px solid rgb(44, 136, 44);
+}
+.transactions-section .list .items .item.negative{
+    border-right: 4px solid red;
+
+}
+.transactions-section .list .items .item:hover{
+    transform: translateX(.5rem);
+}
+.transactions-section .list .items .item .delete-btn{
+    position: absolute;
+    right: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    font-size: 2rem;
+    color: red;
+    padding: .5rem .68rem;
+    transition: .3s;
+    cursor: pointer;
+    display: none;
+}
+.transactions-section .list .items .item:hover .delete-btn {
+    display: inline-block;
+}
+.transactions-section .list .items .item .delete-btn:hover{
+    background: #ff000024;
+    scale: 1.05;
+}
+.form-wrapper{
+    flex-grow: 3;
+    
+}
+.transactions-section #form-container{
+    padding: 2rem 1rem;
+    background:linear-gradient(-135deg,#eef1e4,#e8e9e4);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3),
+    0 -4px -8px rgba(0, 0, 0, 0.3),
+    0 -4px 8px rgba(0, 0, 0, 0.3),
+    0 4px -8px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    border-radius: 1.5rem ;
+    
+}
+.transactions-section #form-container > h3{
+    color: #2d3748;
+    font-size: 1.5rem;
+    letter-spacing: .4px;
+    margin-bottom: 1rem;
+}
+.transactions-section #form-container label{
+    margin-bottom: .3rem;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+.transactions-section #form-container input{
+    border: 1px solid lightgrey;
+    padding: .7rem 1.2rem;
+    border-radius: .8rem;
+    font-size: 1.2rem;
+
+    transition: .3s;
+}
+.transactions-section #form-container input:first-of-type{
+    margin-bottom: 1.5rem;
+}
+.transactions-section #form-container input:focus{
+    transform: scale(1.03);
+    box-shadow: 0  2px 5px rgba(0, 0, 0, 0.3);;
+}
+.transactions-section #form-container p{
+    margin-top:.5rem;
+    margin-bottom:1rem;
+    font-size: 1rem;
+    color: #777;
+}
+.transactions-section #form-container button[type='submit']{
+    padding: 1.2rem;
+    color: white;
+    background: linear-gradient(135deg,#229E23,#3A8A2B);
+    border: none;
+    cursor: pointer;
+    border-radius: 1.2rem;
+    transition: .3s;
+}
+.transactions-section #form-container button[type='submit']:hover{
+    transform: scale(.95);
+}
